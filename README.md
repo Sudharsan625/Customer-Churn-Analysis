@@ -64,3 +64,5 @@ The objective is to identify why customers leave the company and discover patter
 - Cleaned Excel Dataset
 - Power BI Dashboard (.pbix)
 - Dashboard Screenshot
+
+![Customer Churn Dashboard](Screenshots/dashboard.png)
